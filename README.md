@@ -20,11 +20,13 @@ An end-to-end **Excel** analysis of **51,290 order lines** from a global retaile
 3. 🌍 Which markets deserve more investment?
 4. 🏷️ How much does discounting hurt profit?
 
+
 ## 📊 Headline Numbers
 
 | Sales | Profit | Profit margin | Orders | Order lines | Customers | Countries |
 |---|---|---|---|---|---|---|
 | $12.64M | $1.47M | **11.6%** | 25,035 | 51,290 | 1,590 | 147 |
+
 
 ## 🔑 Key Findings
 
@@ -36,6 +38,7 @@ An end-to-end **Excel** analysis of **51,290 order lines** from a global retaile
 | 4 | **Discounting is the biggest leak.** | 22% of order lines (11,328) have a discount above 20% and together lose about **$815K** |
 | 5 | **Deep discounts destroy profit.** | Order lines with a discount above 40% run at a **−74% margin** |
 | 6 | **The biggest market is not the most profitable.** | APAC leads on sales ($3.6M), but the Southeast Asia region earns a 2% margin and the EMEA market 5.5% |
+
 
 ## 💡 Recommendations
 
@@ -55,6 +58,7 @@ An end-to-end **Excel** analysis of **51,290 order lines** from a global retaile
 | 3️⃣ Calculate | A `Calc` sheet of `SUMIFS` / `COUNTIFS` formulas that respond to the dashboard dropdowns |
 | 4️⃣ Present | One-page dashboard with Year, Month and Market dropdowns, KPI tiles, combo and donut charts |
 
+
 ## 📦 Dataset
 
 | | |
@@ -65,6 +69,7 @@ An end-to-end **Excel** analysis of **51,290 order lines** from a global retaile
 | Coverage | 7 markets, 147 countries, 3 categories, 17 sub-categories |
 
 > The raw CSV is not re-uploaded here. Please download it from the Kaggle link above.
+
 
 ## 🧹 Data Preparation
 
@@ -81,6 +86,7 @@ Every step is recorded in the **Cleaning Log** sheet of the workbook.
 | 7 | Created a slim working copy, `Data_Dashboard`, with the 12 columns the dashboard needs | Faster formulas; the full `Data` sheet stays untouched |
 | 8 | Added a `NewOrder` flag (1 for the first line of each order) | Counts 25,035 orders instead of 51,290 lines |
 
+
 ## 🧮 Key Formulas
 
 ```excel
@@ -94,6 +100,7 @@ Month filter:  =IF(Dashboard!$I$4="All",1,MATCH(Dashboard!$I$4,{"Jan","Feb","Mar
 
 The dropdowns on the `Dashboard` sheet feed a `Calc` sheet, so **every KPI and chart updates when the Year, Month or Market selection changes**.
 
+
 ## 💼 Skills Demonstrated
 
 | Skill | Where it was used |
@@ -106,12 +113,6 @@ The dropdowns on the `Dashboard` sheet feed a `Calc` sheet, so **every KPI and c
 | Dashboard design | KPI tiles, combo and donut charts, clear titles |
 | Business storytelling | Findings tied to a number, then a recommendation |
 
-## 💡 Recommendations
-
-- **Cap discounts at 20%.** Without the heavily discounted lines, total profit would be roughly **$2.28M instead of $1.47M**.
-- **Review Table pricing and costs**, since this sub-category loses money at any volume.
-- **Push Technology and Office Supplies**, where each sale is worth more.
-- **Investigate low-margin regions** (Southeast Asia, EMEA) before spending more to grow sales there.
 
 ## 🛠️ What's Inside the Workbook
 
@@ -126,6 +127,7 @@ The dropdowns on the `Dashboard` sheet feed a `Calc` sheet, so **every KPI and c
 
 **Excel skills used:** Tables, PivotTables and PivotCharts, SUMIFS / COUNTIFS, GETPIVOTDATA, data validation dropdowns, combo and donut charts, dashboard design.
 
+
 ## 📁 Repository Structure
 
 ```
@@ -135,17 +137,20 @@ excel-superstore-sales-analysis/
 └── Global_Superstore_Analysis.xlsx
 ```
 
+
 ## ▶️ How to Use
 
 1. Download `Global_Superstore_Analysis.xlsx`
 2. Open the `Dashboard` sheet
 3. Use the **Year**, **Month** and **Market** dropdowns at the top; every KPI and chart updates
 
+
 ## ⚠️ Limitations
 
 - The findings show **patterns, not proven causes**. For example, heavy discounts and losses go together, but this data cannot show that discounts alone cause the losses.
 - The profit figures are as recorded in the dataset; there is no information about how costs were allocated.
 - Order-line counts are used for discount shares; one order can contain several lines.
+
 
 ## 👩‍💻 Author
 
