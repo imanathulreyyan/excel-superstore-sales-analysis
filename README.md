@@ -5,7 +5,7 @@
 ![Focus](https://img.shields.io/badge/Focus-Sales%20%26%20Profit-E8590C)
 ![Dataset](https://img.shields.io/badge/Data-Kaggle%20Global%20Superstore-1E9E8F)
 
-> **Sales doubled between 2011 and 2014, but the profit margin barely moved. Where is the money leaking?**
+> **Sales grew 90% between 2011 and 2014, but the profit margin barely moved. Where is the money leaking?**
 
 An end-to-end **Excel** analysis of **51,290 order lines** from a global retailer: data cleaning, pivot tables, formula-driven KPIs and an interactive dashboard, finishing with clear business recommendations. The biggest finding: **discounts above 20% lose about $815K**, and without them profit would be roughly **$2.28M instead of $1.47M**.
 
@@ -106,11 +106,12 @@ The dropdowns on the `Dashboard` sheet feed a `Calc` sheet, so **every KPI and c
 | Dashboard design | KPI tiles, combo and donut charts, clear titles |
 | Business storytelling | Findings tied to a number, then a recommendation |
 
-## ⚠️ Limitations
+## 💡 Recommendations
 
-- The findings show **patterns, not proven causes**. For example, heavy discounts and losses go together, but this data cannot show that discounts alone cause the losses.
-- The profit figures are as recorded in the dataset; there is no information about how costs were allocated.
-- Order-line counts are used for discount shares; one order can contain several lines.
+- **Cap discounts at 20%.** Without the heavily discounted lines, total profit would be roughly **$2.28M instead of $1.47M**.
+- **Review Table pricing and costs**, since this sub-category loses money at any volume.
+- **Push Technology and Office Supplies**, where each sale is worth more.
+- **Investigate low-margin regions** (Southeast Asia, EMEA) before spending more to grow sales there.
 
 ## 🛠️ What's Inside the Workbook
 
@@ -122,6 +123,8 @@ The dropdowns on the `Dashboard` sheet feed a `Calc` sheet, so **every KPI and c
 | `Data` | Cleaned dataset (Excel Table `tblSales`) |
 | `Data_Dashboard`, `Chart_Data` | Slim working copy and chart helper data |
 | `Cleaning Log` | Record of every cleaning step |
+
+**Excel skills used:** Tables, PivotTables and PivotCharts, SUMIFS / COUNTIFS, GETPIVOTDATA, data validation dropdowns, combo and donut charts, dashboard design.
 
 ## 📁 Repository Structure
 
@@ -137,6 +140,12 @@ excel-superstore-sales-analysis/
 1. Download `Global_Superstore_Analysis.xlsx`
 2. Open the `Dashboard` sheet
 3. Use the **Year**, **Month** and **Market** dropdowns at the top; every KPI and chart updates
+
+## ⚠️ Limitations
+
+- The findings show **patterns, not proven causes**. For example, heavy discounts and losses go together, but this data cannot show that discounts alone cause the losses.
+- The profit figures are as recorded in the dataset; there is no information about how costs were allocated.
+- Order-line counts are used for discount shares; one order can contain several lines.
 
 ## 👩‍💻 Author
 
